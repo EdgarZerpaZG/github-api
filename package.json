@@ -1,0 +1,30 @@
+{
+  "name": "github-api",
+  "version": "1.0.0",
+  "description": "Connection to github profile and repositories",
+  "main": "main.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EdgarZerpaZG/github-api.git"
+  },
+  "author": "Edgar Zerpa",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/EdgarZerpaZG/github-api/issues"
+  },
+  "homepage": "https://github.com/EdgarZerpaZG/github-api#readme",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.0.5"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}

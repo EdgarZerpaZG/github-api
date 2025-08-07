@@ -1,0 +1,9 @@
+node_modules
+.DS_Store
+.vscode
+.env
+package-lock.json
+yarn.lock
+*.log
+test-results.html
+bundle.js
