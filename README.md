@@ -17,14 +17,15 @@ npm install express dotenv axios
 ```
 3. Create a file .env inside public folder where you gonna save your Github credentials:
 
-CLIENT_ID=
-CLIENT_SECRET=
-CALLBACK_URL=http://localhost:3000/callback (to run in local)
+- CLIENT_ID=
+- CLIENT_SECRET=
+- CALLBACK_URL=http://localhost:3000/callback (to run in local)
 
 4. Run the command:
 ```
-npm server.js
+node server.js
 ```
-5. Unit test command(optional):
-
+5. Unit test command(optional): only to run some example test inside the project with Jest
+```
 npm install --save-dev jest
+```
